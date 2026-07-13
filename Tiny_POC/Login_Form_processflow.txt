@@ -1,0 +1,38 @@
+React UI
+
+        │
+        ▼
+
+Login Form
+
+        │
+POST /login
+
+        │
+        ▼
+
+.NET API
+
+Validate User
+
+        │
+
+Generate JWT
+
+        │
+
+Return Token
+
+{
+ token:"eyJhbGci..."
+}
+
+        │
+
+React
+
+Store Token
+
+↓
+
+Protected Pages
